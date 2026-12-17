@@ -4,6 +4,7 @@ build/
 dist/
 __mypy__/
 .mypy_cache/
+paper/
 
 *.aux
 *.bbl
@@ -13,3 +14,4 @@ __mypy__/
 *.run.xml
 *.toc
 *.json
+CLAUDE.md
